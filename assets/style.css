@@ -126,6 +126,11 @@ footer { padding: 56px 0 44px; color: var(--mid); font-size: 15px; }
 .post .big { list-style: none; padding: 0; margin: 22px 0; display: grid; gap: 14px; }
 .post .big li strong { color: var(--navy); font-size: 26px; margin-right: 6px; }
 .post .credits { font-size: 16px; color: var(--mid); }
+.post figure a { display: block; cursor: zoom-in; }
+.post table.roles { width: 100%; border-collapse: collapse; margin: 14px 0 18px; font-size: 16px; line-height: 1.5; }
+.post table.roles th, .post table.roles td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.post table.roles th { font-size: 14px; color: var(--mid); font-weight: 700; }
+.post table.roles td:first-child { font-weight: 700; white-space: nowrap; }
 
 @media (max-width: 760px) {
   body { font-size: 17px; }
