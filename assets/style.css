@@ -132,6 +132,12 @@ footer { padding: 56px 0 44px; color: var(--mid); font-size: 15px; }
 .post table.roles th { font-size: 14px; color: var(--mid); font-weight: 700; }
 .post table.roles td:first-child { font-weight: 700; white-space: nowrap; }
 
+.post table.summary { width: 100%; border-collapse: collapse; margin: 14px 0 18px; font-size: 15px; line-height: 1.5; }
+.post table.summary th, .post table.summary td { text-align: left; vertical-align: top; padding: 10px 10px; border-bottom: 1px solid var(--line); }
+.post table.summary th { font-size: 14px; color: var(--mid); font-weight: 700; }
+.post table.summary td:first-child { font-weight: 700; width: 26%; }
+.post table.summary td:last-child { color: var(--mid); width: 24%; }
+
 @media (max-width: 760px) {
   body { font-size: 17px; }
   .hero { padding: 52px 0 24px; }
@@ -146,4 +152,10 @@ footer { padding: 56px 0 44px; color: var(--mid); font-size: 15px; }
   .top nav { gap: 12px; }
   h2 { font-size: 28px; }
   .xp li { flex-direction: column; gap: 2px; }
+  .post table.summary thead { display: none; }
+  .post table.summary tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .post table.summary td { display: block; width: auto; padding: 2px 0; border: 0; font-size: 15px; }
+  .post table.summary td:first-child { width: auto; font-size: 16px; }
+  .post table.summary td:last-child { width: auto; }
+  .post table.summary td:last-child::before { content: "Seberapa yakin: "; font-weight: 700; }
 }
