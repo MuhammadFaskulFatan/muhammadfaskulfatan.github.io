@@ -114,6 +114,8 @@ footer { padding: 56px 0 44px; color: var(--mid); font-size: 15px; }
 
 /* case study page */
 .post { max-width: 720px; margin: 0 auto; padding: 56px 24px 24px; }
+.post .postbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; }
+.post .postbar .lang { font-size: 16px; }
 .post .back { font-size: 16px; text-decoration: none; }
 .post h1 { font-size: clamp(32px, 5.4vw, 46px); line-height: 1.12; margin: 18px 0 8px; letter-spacing: -0.4px; }
 .post .lede { color: var(--mid); font-size: 20px; margin: 0 0 24px; }
